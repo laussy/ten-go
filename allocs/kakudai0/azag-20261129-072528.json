@@ -5,7 +5,7 @@
  "kernels": 14,
  "hours": 7.848,
  "created": 1795933528,
- "deadline": 1795983109,
+ "deadline": 1795989161,
  "cost_kernel_h": 80.9,
  "pumps": [
   30000087,
@@ -56,5 +56,6 @@
   "asked": 2.0
  },
  "grace": 52037,
- "updated": 1795981343
+ "updated": 1795981343,
+ "encho": 1
 }
