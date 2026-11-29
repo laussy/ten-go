@@ -12,17 +12,20 @@
   20000086
  ],
  "done": [
-  20000085
+  20000085,
+  20000086
  ],
  "times": {
   "600e120": [
-   19313
+   19313,
+   19407
   ]
  },
  "results": [
-  "results/kakudai0/yzao-20261128-141742-1.tgz"
+  "results/kakudai0/yzao-20261128-141742-1.tgz",
+  "results/kakudai0/yzao-20261128-141742-2.tgz"
  ],
- "status": "open",
+ "status": "finished",
  "tengo": "1.57",
  "shinshu": null,
  "shugeki": false,
@@ -32,5 +35,5 @@
   "asked": 2.0
  },
  "grace": 32622,
- "updated": 1795910467
+ "updated": 1795910806
 }
