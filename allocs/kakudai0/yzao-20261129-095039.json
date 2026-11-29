@@ -11,9 +11,17 @@
   20000089,
   20000090
  ],
- "done": [],
- "times": {},
- "results": [],
+ "done": [
+  20000089
+ ],
+ "times": {
+  "600e120": [
+   20325
+  ]
+ },
+ "results": [
+  "results/kakudai0/yzao-20261129-095039-1.tgz"
+ ],
  "status": "open",
  "tengo": "1.57",
  "shinshu": null,
@@ -24,5 +32,6 @@
   "asked": 2.0
  },
  "grace": 24785,
- "encho": 1
+ "encho": 1,
+ "updated": 1795982072
 }
