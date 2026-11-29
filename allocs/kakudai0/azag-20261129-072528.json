@@ -16,9 +16,20 @@
   30000092,
   30000093
  ],
- "done": [],
- "times": {},
- "results": [],
+ "done": [
+  30000087
+ ],
+ "times": {
+  "500e120": [
+   16126
+  ],
+  "600e120": [
+   29796
+  ]
+ },
+ "results": [
+  "results/kakudai0/azag-20261129-072528-1.tgz"
+ ],
  "status": "open",
  "tengo": "1.57",
  "shinshu": null,
@@ -28,5 +39,6 @@
   "window": 24,
   "asked": 2.0
  },
- "grace": 52037
+ "grace": 52037,
+ "updated": 1795964088
 }
