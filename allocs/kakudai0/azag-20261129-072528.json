@@ -22,7 +22,8 @@
   30000089,
   30000090,
   30000091,
-  30000092
+  30000092,
+  30000093
  ],
  "times": {
   "500e120": [
@@ -31,7 +32,8 @@
    15710,
    15818,
    16211,
-   16834
+   16834,
+   17287
   ],
   "600e120": [
    29796,
@@ -39,7 +41,8 @@
    32132,
    30550,
    33043,
-   33261
+   33261,
+   34970
   ]
  },
  "results": [
@@ -48,9 +51,10 @@
   "results/kakudai0/azag-20261129-072528-3.tgz",
   "results/kakudai0/azag-20261129-072528-4.tgz",
   "results/kakudai0/azag-20261129-072528-5.tgz",
-  "results/kakudai0/azag-20261129-072528-6.tgz"
+  "results/kakudai0/azag-20261129-072528-6.tgz",
+  "results/kakudai0/azag-20261129-072528-7.tgz"
  ],
- "status": "open",
+ "status": "finished",
  "tengo": "1.57",
  "shinshu": null,
  "shugeki": false,
@@ -60,6 +64,6 @@
   "asked": 2.0
  },
  "grace": 52037,
- "updated": 1795985327,
+ "updated": 1795988462,
  "encho": 2
 }
