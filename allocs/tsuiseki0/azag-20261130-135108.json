@@ -1,0 +1,33 @@
+{
+ "id": "azag-20261130-135108",
+ "campaign": "tsuiseki0",
+ "machine": "azag",
+ "kernels": 32,
+ "hours": 2.857,
+ "created": 1796043068,
+ "deadline": 1796065694,
+ "cost_kernel_h": 41.1,
+ "pumps": [
+  10000077,
+  10000078,
+  10000079,
+  10000080,
+  10000081,
+  10000082,
+  10000083,
+  10000084
+ ],
+ "done": [],
+ "times": {},
+ "results": [],
+ "status": "open",
+ "tengo": "1.58",
+ "shinshu": null,
+ "shugeki": false,
+ "tekizai": {
+  "lean": "large",
+  "window": 16,
+  "asked": 2.0
+ },
+ "grace": 23092
+}
