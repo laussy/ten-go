@@ -14,19 +14,22 @@
  ],
  "done": [
   20000097,
-  20000096
+  20000096,
+  20000095
  ],
  "times": {
   "600e120": [
    28383,
-   28659
+   28659,
+   28720
   ]
  },
  "results": [
   "results/kakudai0/azag-20261129-172737-1.tgz",
-  "results/kakudai0/azag-20261129-172737-2.tgz"
+  "results/kakudai0/azag-20261129-172737-2.tgz",
+  "results/kakudai0/azag-20261129-172737-3.tgz"
  ],
- "status": "open",
+ "status": "finished",
  "tengo": "1.57",
  "shinshu": null,
  "shugeki": false,
@@ -36,5 +39,5 @@
   "asked": 2.0
  },
  "grace": 35380,
- "updated": 1795999057
+ "updated": 1795999078
 }
