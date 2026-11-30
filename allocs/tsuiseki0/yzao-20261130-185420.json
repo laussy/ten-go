@@ -8,8 +8,7 @@
  "deadline": 1796079260,
  "cost_kernel_h": 5.9,
  "pumps": [
-  10000116,
-  10000117
+  10000116
  ],
  "done": [],
  "times": {},
@@ -22,5 +21,6 @@
   "lean": "small",
   "window": 8
  },
- "grace": 13217
+ "grace": 13217,
+ "uchikiri": 1796061699
 }
