@@ -12,9 +12,26 @@
   10000064,
   10000065
  ],
- "done": [],
- "times": {},
- "results": [],
+ "done": [
+  10000063
+ ],
+ "times": {
+  "150w80": [
+   947
+  ],
+  "250e80": [
+   1389
+  ],
+  "300e80": [
+   2456
+  ],
+  "400e80": [
+   5748
+  ]
+ },
+ "results": [
+  "results/tsuiseki0/yzao-20261130-112531-1.tgz"
+ ],
  "status": "open",
  "tengo": "1.58",
  "shinshu": null,
@@ -23,5 +40,6 @@
   "lean": "small",
   "window": 8
  },
- "grace": 9368
+ "grace": 9368,
+ "updated": 1796040100
 }
