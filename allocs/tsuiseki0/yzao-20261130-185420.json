@@ -10,10 +10,27 @@
  "pumps": [
   10000116
  ],
- "done": [],
- "times": {},
- "results": [],
- "status": "open",
+ "done": [
+  10000116
+ ],
+ "times": {
+  "250e80": [
+   1442
+  ],
+  "150w80": [
+   1026
+  ],
+  "300e80": [
+   2398
+  ],
+  "400e80": [
+   6604
+  ]
+ },
+ "results": [
+  "results/tsuiseki0/yzao-20261130-185420-1.tgz"
+ ],
+ "status": "finished",
  "tengo": "1.58",
  "shinshu": null,
  "shugeki": false,
@@ -22,5 +39,6 @@
   "window": 8
  },
  "grace": 13217,
- "uchikiri": 1796061699
+ "uchikiri": 1796061699,
+ "updated": 1796068294
 }
