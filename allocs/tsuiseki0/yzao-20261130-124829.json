@@ -1,0 +1,27 @@
+{
+ "id": "yzao-20261130-124829",
+ "campaign": "tsuiseki0",
+ "machine": "yzao",
+ "kernels": 5,
+ "hours": 2.0,
+ "created": 1796039309,
+ "deadline": 1796057309,
+ "cost_kernel_h": 6.2,
+ "pumps": [
+  10000074,
+  10000075,
+  10000076
+ ],
+ "done": [],
+ "times": {},
+ "results": [],
+ "status": "open",
+ "tengo": "1.58",
+ "shinshu": null,
+ "shugeki": false,
+ "tekizai": {
+  "lean": "small",
+  "window": 8
+ },
+ "grace": 9368
+}
