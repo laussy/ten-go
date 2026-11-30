@@ -13,15 +13,18 @@
   20000097
  ],
  "done": [
-  20000097
+  20000097,
+  20000096
  ],
  "times": {
   "600e120": [
-   28383
+   28383,
+   28659
   ]
  },
  "results": [
-  "results/kakudai0/azag-20261129-172737-1.tgz"
+  "results/kakudai0/azag-20261129-172737-1.tgz",
+  "results/kakudai0/azag-20261129-172737-2.tgz"
  ],
  "status": "open",
  "tengo": "1.57",
@@ -33,5 +36,5 @@
   "asked": 2.0
  },
  "grace": 35380,
- "updated": 1795998755
+ "updated": 1795999057
 }
