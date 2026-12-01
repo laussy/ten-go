@@ -11,9 +11,26 @@
   10000153,
   10000154
  ],
- "done": [],
- "times": {},
- "results": [],
+ "done": [
+  10000153
+ ],
+ "times": {
+  "250e80": [
+   1697
+  ],
+  "150w80": [
+   1152
+  ],
+  "300e80": [
+   2821
+  ],
+  "400e80": [
+   6679
+  ]
+ },
+ "results": [
+  "results/tsuiseki0/yzao-20261130-234329-1.tgz"
+ ],
  "status": "open",
  "tengo": "1.58",
  "shinshu": null,
@@ -22,5 +39,6 @@
   "lean": "small",
   "window": 8
  },
- "grace": 13521
+ "grace": 13521,
+ "updated": 1796085485
 }
