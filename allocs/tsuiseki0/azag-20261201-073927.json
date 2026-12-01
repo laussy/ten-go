@@ -17,9 +17,23 @@
   10000223,
   10000224
  ],
- "done": [],
- "times": {},
- "results": [],
+ "done": [
+  10000217
+ ],
+ "times": {
+  "150w80": [
+   1667
+  ],
+  "250e80": [
+   2311
+  ],
+  "300e80": [
+   4004
+  ]
+ },
+ "results": [
+  "results/tsuiseki0/azag-20261201-073927-1.tgz"
+ ],
  "status": "open",
  "tengo": "1.58",
  "shinshu": null,
@@ -29,5 +43,6 @@
   "window": 16,
   "asked": 2.0
  },
- "grace": 22895
+ "grace": 22895,
+ "updated": 1796117078
 }
