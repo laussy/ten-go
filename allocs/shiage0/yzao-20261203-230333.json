@@ -20,20 +20,23 @@
   30000153,
   30000154,
   30000155,
-  30000156
+  30000156,
+  30000157
  ],
  "times": {
   "250e80": [
    1345,
    1309,
    1481,
-   1336
+   1336,
+   1469
   ],
   "150w80": [
    975,
    1065,
    898,
-   954
+   954,
+   1025
   ],
   "300e80": [
    2324,
@@ -46,12 +49,13 @@
   "results/shiage0/yzao-20261203-230333-1.tgz",
   "results/shiage0/yzao-20261203-230333-2.tgz",
   "results/shiage0/yzao-20261203-230333-3.tgz",
-  "results/shiage0/yzao-20261203-230333-4.tgz"
+  "results/shiage0/yzao-20261203-230333-4.tgz",
+  "results/shiage0/yzao-20261203-230333-5.tgz"
  ],
  "status": "open",
  "tengo": "1.58",
  "shinshu": null,
  "shugeki": true,
  "grace": 6176,
- "updated": 1796340342
+ "updated": 1796341074
 }
