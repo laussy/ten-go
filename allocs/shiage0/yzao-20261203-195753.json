@@ -19,34 +19,39 @@
  "done": [
   30000139,
   30000140,
-  30000141
+  30000141,
+  30000142
  ],
  "times": {
   "250e80": [
    1419,
    1394,
-   1411
+   1411,
+   1264
   ],
   "150w80": [
    1024,
    990,
-   984
+   984,
+   1019
   ],
   "300e80": [
    2459,
    2413,
-   2420
+   2420,
+   2254
   ]
  },
  "results": [
   "results/shiage0/yzao-20261203-195753-1.tgz",
   "results/shiage0/yzao-20261203-195753-2.tgz",
-  "results/shiage0/yzao-20261203-195753-3.tgz"
+  "results/shiage0/yzao-20261203-195753-3.tgz",
+  "results/shiage0/yzao-20261203-195753-4.tgz"
  ],
  "status": "open",
  "tengo": "1.58",
  "shinshu": null,
  "shugeki": true,
  "grace": 6196,
- "updated": 1796328717
+ "updated": 1796329264
 }
