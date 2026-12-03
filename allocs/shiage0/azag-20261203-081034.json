@@ -28,23 +28,27 @@
  "done": [
   20000025,
   20000026,
-  20000027
+  20000027,
+  20000028
  ],
  "times": {
   "400e120": [
    13150,
    13226,
-   13330
+   13330,
+   13019
   ],
   "500e120": [
    27175,
-   27646
+   27646,
+   27099
   ]
  },
  "results": [
   "results/shiage0/azag-20261203-081034-1.tgz",
   "results/shiage0/azag-20261203-081034-2.tgz",
-  "results/shiage0/azag-20261203-081034-3.tgz"
+  "results/shiage0/azag-20261203-081034-3.tgz",
+  "results/shiage0/azag-20261203-081034-4.tgz"
  ],
  "status": "open",
  "tengo": "1.58",
@@ -56,5 +60,5 @@
   "asked": 2.0
  },
  "grace": 52052,
- "updated": 1796314000
+ "updated": 1796314122
 }
