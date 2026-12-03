@@ -16,12 +16,27 @@
   30000095,
   30000096
  ],
- "done": [],
- "times": {},
- "results": [],
+ "done": [
+  30000090
+ ],
+ "times": {
+  "250e80": [
+   1394
+  ],
+  "150w80": [
+   1040
+  ],
+  "300e80": [
+   2459
+  ]
+ },
+ "results": [
+  "results/shiage0/yzao-20261203-074404-1.tgz"
+ ],
  "status": "open",
  "tengo": "1.58",
  "shinshu": null,
  "shugeki": true,
- "grace": 6130
+ "grace": 6130,
+ "updated": 1796282982
 }
