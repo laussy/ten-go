@@ -10,14 +10,29 @@
  "pumps": [
   30000195
  ],
- "done": [],
- "times": {},
- "results": [],
- "status": "open",
+ "done": [
+  30000195
+ ],
+ "times": {
+  "250e80": [
+   1300
+  ],
+  "150w80": [
+   985
+  ],
+  "300e80": [
+   1946
+  ]
+ },
+ "results": [
+  "results/shiage0/yzao-20261204-083006-1.tgz"
+ ],
+ "status": "finished",
  "tengo": "1.58",
  "shinshu": null,
  "shugeki": true,
  "grace": 6122,
  "uchikiri": 1796390249,
- "encho": 1
+ "encho": 1,
+ "updated": 1796392195
 }
