@@ -16,26 +16,31 @@
   30000250
  ],
  "done": [
-  30000245
+  30000245,
+  30000246
  ],
  "times": {
   "150w80": [
-   1130
+   1130,
+   1225
   ],
   "250e80": [
-   1492
+   1492,
+   1597
   ],
   "300e80": [
-   2817
+   2817,
+   2777
   ]
  },
  "results": [
-  "results/shiage0/yzao-20261205-045253-1.tgz"
+  "results/shiage0/yzao-20261205-045253-1.tgz",
+  "results/shiage0/yzao-20261205-045253-2.tgz"
  ],
  "status": "open",
  "tengo": "1.58",
  "shinshu": null,
  "shugeki": true,
  "grace": 6142,
- "updated": 1796445631
+ "updated": 1796446543
 }
