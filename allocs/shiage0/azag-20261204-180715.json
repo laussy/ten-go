@@ -26,18 +26,21 @@
   20000136
  ],
  "done": [
-  20000121
+  20000121,
+  20000122
  ],
  "times": {
   "400e120": [
-   12526
+   12526,
+   12472
   ],
   "500e120": [
    26414
   ]
  },
  "results": [
-  "results/shiage0/azag-20261204-180715-1.tgz"
+  "results/shiage0/azag-20261204-180715-1.tgz",
+  "results/shiage0/azag-20261204-180715-2.tgz"
  ],
  "status": "open",
  "tengo": "1.58",
@@ -49,5 +52,5 @@
   "asked": 2.0
  },
  "grace": 50927,
- "updated": 1796430504
+ "updated": 1796431717
 }
