@@ -1,0 +1,21 @@
+{
+ "id": "yzao-20261205-192759",
+ "campaign": "shiage0",
+ "machine": "yzao",
+ "kernels": 4,
+ "hours": 2.0,
+ "created": 1796495279,
+ "deadline": 1796523670,
+ "cost_kernel_h": 3.9,
+ "pumps": [
+  10000083
+ ],
+ "done": [],
+ "times": {},
+ "results": [],
+ "status": "open",
+ "tengo": "1.58",
+ "shinshu": null,
+ "shugeki": true,
+ "grace": 17658
+}
