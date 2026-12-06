@@ -11,10 +11,11 @@
  "done": [],
  "times": {},
  "results": [],
- "status": "open",
+ "status": "finished",
  "tengo": "1.58",
  "shinshu": null,
  "shugeki": true,
  "grace": 23047,
- "uchikiri": 1796566983
+ "uchikiri": 1796566983,
+ "updated": 1796566987
 }
