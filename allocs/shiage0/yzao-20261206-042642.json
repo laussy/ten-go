@@ -10,12 +10,21 @@
  "pumps": [
   10000095
  ],
- "done": [],
- "times": {},
- "results": [],
- "status": "open",
+ "done": [
+  10000095
+ ],
+ "times": {
+  "500e120": [
+   19008
+  ]
+ },
+ "results": [
+  "results/shiage0/yzao-20261206-042642-1.tgz"
+ ],
+ "status": "finished",
  "tengo": "1.58",
  "shinshu": null,
  "shugeki": true,
- "grace": 17715
+ "grace": 17715,
+ "updated": 1796546610
 }
