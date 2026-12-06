@@ -5,7 +5,7 @@
  "kernels": 7,
  "hours": 2.0,
  "created": 1796527853,
- "deadline": 1796556821,
+ "deadline": 1796562844,
  "cost_kernel_h": 4.0,
  "pumps": [
   10000099
@@ -17,5 +17,6 @@
  "tengo": "1.58",
  "shinshu": null,
  "shugeki": true,
- "grace": 18140
+ "grace": 18140,
+ "encho": 1
 }
