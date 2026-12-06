@@ -7,9 +7,7 @@
  "created": 1796547502,
  "deadline": 1796582359,
  "cost_kernel_h": 5.1,
- "pumps": [
-  10000103
- ],
+ "pumps": [],
  "done": [],
  "times": {},
  "results": [],
@@ -17,5 +15,6 @@
  "tengo": "1.58",
  "shinshu": null,
  "shugeki": true,
- "grace": 23047
+ "grace": 23047,
+ "uchikiri": 1796566983
 }
