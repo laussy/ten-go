@@ -27,9 +27,23 @@
   35,
   36
  ],
- "done": [],
- "times": {},
- "results": [],
+ "done": [
+  19
+ ],
+ "times": {
+  "300e80": [
+   4342
+  ],
+  "150w80": [
+   1963
+  ],
+  "250e80": [
+   2665
+  ]
+ },
+ "results": [
+  "results/umeru0/azag-20261207-142424-1.tgz"
+ ],
  "status": "open",
  "tengo": "1.59",
  "shinshu": null,
@@ -38,5 +52,6 @@
   "lean": "large",
   "window": 36
  },
- "grace": 9841
+ "grace": 9841,
+ "updated": 1796656884
 }
