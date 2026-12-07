@@ -28,21 +28,25 @@
   36
  ],
  "done": [
-  19
+  19,
+  20
  ],
  "times": {
   "300e80": [
    4342
   ],
   "150w80": [
-   1963
+   1963,
+   1913
   ],
   "250e80": [
-   2665
+   2665,
+   2566
   ]
  },
  "results": [
-  "results/umeru0/azag-20261207-142424-1.tgz"
+  "results/umeru0/azag-20261207-142424-1.tgz",
+  "results/umeru0/azag-20261207-142424-2.tgz"
  ],
  "status": "open",
  "tengo": "1.59",
@@ -53,5 +57,5 @@
   "window": 36
  },
  "grace": 9841,
- "updated": 1796656884
+ "updated": 1796660549
 }
