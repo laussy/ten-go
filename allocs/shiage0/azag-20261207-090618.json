@@ -43,7 +43,8 @@
   20000307,
   20000309,
   10000103,
-  10000104
+  10000104,
+  10000105
  ],
  "times": {
   "400e120": [
@@ -75,7 +76,8 @@
    30391,
    29892,
    29635,
-   29989
+   29989,
+   29873
   ]
  },
  "results": [
@@ -93,7 +95,8 @@
   "results/shiage0/azag-20261207-090618-12.tgz",
   "results/shiage0/azag-20261207-090618-13.tgz",
   "results/shiage0/azag-20261207-090618-14.tgz",
-  "results/shiage0/azag-20261207-090618-15.tgz"
+  "results/shiage0/azag-20261207-090618-15.tgz",
+  "results/shiage0/azag-20261207-090618-16.tgz"
  ],
  "status": "open",
  "tengo": "1.58",
@@ -105,6 +108,6 @@
   "asked": 2.0
  },
  "grace": 50382,
- "updated": 1796677573,
+ "updated": 1796677919,
  "encho": 1
 }
