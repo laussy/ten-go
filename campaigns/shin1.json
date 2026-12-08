@@ -1,0 +1,90 @@
+{
+ "name": "shin1",
+ "prefix": "hpsy",
+ "about": "shin (\u82af, the core) 1: the case of Fig. 0QbAG (uijin's, curve k = 0 of Sec. 26, gamma_sigma = 293/780364 g, 'the big case'): a pilot of order 400 at 120 digits at 9 pumps of 5-10 g, where order 300 stops (Sec. 73 of report 0JOalb; Fabrice, 8 Dec 2026, 'yes, declare the order-400 pilot'); code/shin1_specs.py 1.0",
+ "params": {
+  "GA": "1/10",
+  "GS": "293/780364",
+  "PREC": "120",
+  "MEMMIN": "6"
+ },
+ "ref": {
+  "400e120": 11706
+ },
+ "kind": "parts",
+ "pumps": [
+  [
+   0,
+   "5.2085",
+   [
+    "400e120"
+   ]
+  ],
+  [
+   1,
+   "5.6",
+   [
+    "400e120"
+   ]
+  ],
+  [
+   2,
+   "6",
+   [
+    "400e120"
+   ]
+  ],
+  [
+   3,
+   "6.5",
+   [
+    "400e120"
+   ]
+  ],
+  [
+   4,
+   "7",
+   [
+    "400e120"
+   ]
+  ],
+  [
+   5,
+   "7.5",
+   [
+    "400e120"
+   ]
+  ],
+  [
+   6,
+   "8",
+   [
+    "400e120"
+   ]
+  ],
+  [
+   7,
+   "9",
+   [
+    "400e120"
+   ]
+  ],
+  [
+   8,
+   "10",
+   [
+    "400e120"
+   ]
+  ]
+ ],
+ "parts": [
+  {
+   "kind": "list",
+   "prefix": "hpsy",
+   "base": 0,
+   "about": "order 400e120 at 5.2085 (with 400e160 of Sec. 34), 5.6, 6.0 (shin0's), 6.5, 7, 7.5, 8, 9, 10 g (Sec. 35's, with 300e160)",
+   "pumps": 9,
+   "left_out": 0
+  }
+ ]
+}
