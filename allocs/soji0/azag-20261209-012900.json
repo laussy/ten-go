@@ -27,9 +27,23 @@
   10000121,
   10000122
  ],
- "done": [],
- "times": {},
- "results": [],
+ "done": [
+  10000105
+ ],
+ "times": {
+  "150w80": [
+   1721
+  ],
+  "250e80": [
+   2373
+  ],
+  "300e80": [
+   4089
+  ]
+ },
+ "results": [
+  "results/soji0/azag-20261209-012900-1.tgz"
+ ],
  "status": "open",
  "tengo": "1.59",
  "shinshu": null,
@@ -38,5 +52,6 @@
   "lean": "large",
   "window": 36
  },
- "grace": 10748
+ "grace": 10748,
+ "updated": 1796780275
 }
