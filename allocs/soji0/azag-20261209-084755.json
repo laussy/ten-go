@@ -78,9 +78,20 @@
   20000150,
   20000151
  ],
- "done": [],
- "times": {},
- "results": [],
+ "done": [
+  20000083
+ ],
+ "times": {
+  "200e80": [
+   1091
+  ],
+  "150w80": [
+   1602
+  ]
+ },
+ "results": [
+  "results/soji0/azag-20261209-084755-1.tgz"
+ ],
  "status": "open",
  "tengo": "1.59",
  "shinshu": null,
@@ -89,5 +100,6 @@
   "lean": "large",
   "window": 138
  },
- "grace": 3600
+ "grace": 3600,
+ "updated": 1796804122
 }
