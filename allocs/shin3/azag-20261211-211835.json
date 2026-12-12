@@ -42,15 +42,20 @@
   127
  ],
  "done": [
-  96
+  96,
+  98,
+  102
  ],
  "times": {
   "400e160": [
-   15259
+   15259,
+   15248,
+   15592
   ]
  },
  "results": [
-  "results/shin3/azag-20261211-211835-1.tgz"
+  "results/shin3/azag-20261211-211835-1.tgz",
+  "results/shin3/azag-20261211-211835-2.tgz"
  ],
  "status": "open",
  "tengo": "1.59",
@@ -62,5 +67,5 @@
   "asked": 2.0
  },
  "grace": 19481,
- "updated": 1797035618
+ "updated": 1797036104
 }
