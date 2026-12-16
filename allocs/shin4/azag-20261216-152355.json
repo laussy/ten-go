@@ -49,7 +49,9 @@
   51,
   46,
   50,
-  63
+  63,
+  43,
+  57
  ],
  "times": {
   "400e160": [
@@ -59,14 +61,17 @@
    15249,
    15328,
    15290,
-   15120
+   15120,
+   15406,
+   15285
   ]
  },
  "results": [
   "results/shin4/azag-20261216-152355-1.tgz",
   "results/shin4/azag-20261216-152355-2.tgz",
   "results/shin4/azag-20261216-152355-3.tgz",
-  "results/shin4/azag-20261216-152355-4.tgz"
+  "results/shin4/azag-20261216-152355-4.tgz",
+  "results/shin4/azag-20261216-152355-5.tgz"
  ],
  "status": "open",
  "tengo": "1.59",
@@ -78,5 +83,5 @@
   "asked": 2.0
  },
  "grace": 18250,
- "updated": 1797446547
+ "updated": 1797446608
 }
