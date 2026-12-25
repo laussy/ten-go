@@ -72,7 +72,8 @@
   10000405,
   10000406,
   10000407,
-  10000408
+  10000408,
+  10000409
  ],
  "times": {
   "500e120": [
@@ -106,7 +107,8 @@
    28898,
    28742,
    28316,
-   28645
+   28645,
+   28404
   ]
  },
  "results": [
@@ -131,9 +133,10 @@
   "results/shin5/azag-20261225-093418-19.tgz",
   "results/shin5/azag-20261225-093418-20.tgz",
   "results/shin5/azag-20261225-093418-21.tgz",
-  "results/shin5/azag-20261225-093418-22.tgz"
+  "results/shin5/azag-20261225-093418-22.tgz",
+  "results/shin5/azag-20261225-093418-23.tgz"
  ],
- "status": "open",
+ "status": "finished",
  "tengo": "1.59",
  "shinshu": null,
  "shugeki": false,
@@ -143,5 +146,5 @@
   "asked": 2.0
  },
  "grace": 35442,
- "updated": 1798223591
+ "updated": 1798223965
 }
