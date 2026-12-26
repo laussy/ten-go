@@ -29,9 +29,17 @@
   18,
   19
  ],
- "done": [],
- "times": {},
- "results": [],
+ "done": [
+  11
+ ],
+ "times": {
+  "500e160": [
+   29337
+  ]
+ },
+ "results": [
+  "results/shin6/azag-20261226-120715-1.tgz"
+ ],
  "status": "open",
  "tengo": "1.59",
  "shinshu": null,
@@ -41,5 +49,6 @@
   "window": 40,
   "asked": 2.0
  },
- "grace": 34008
+ "grace": 34008,
+ "updated": 1798312614
 }
