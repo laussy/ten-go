@@ -11,10 +11,20 @@
   169,
   170
  ],
- "done": [],
- "times": {},
- "results": [],
- "status": "open",
+ "done": [
+  169,
+  170
+ ],
+ "times": {
+  "500e160": [
+   12717,
+   13558
+  ]
+ },
+ "results": [
+  "results/shin6/yzao-20261228-103113-1.tgz"
+ ],
+ "status": "finished",
  "tengo": "1.59",
  "shinshu": null,
  "shugeki": false,
@@ -22,5 +32,6 @@
   "lean": "small",
   "window": 8
  },
- "grace": 34008
+ "grace": 34008,
+ "updated": 1798463833
 }
