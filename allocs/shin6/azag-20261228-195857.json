@@ -10,10 +10,18 @@
  "pumps": [
   204
  ],
- "done": [],
- "times": {},
- "results": [],
- "status": "open",
+ "done": [
+  204
+ ],
+ "times": {
+  "500e160": [
+   33534
+  ]
+ },
+ "results": [
+  "results/shin6/azag-20261228-195857-1.tgz"
+ ],
+ "status": "finished",
  "tengo": "1.59",
  "shinshu": null,
  "shugeki": false,
@@ -22,5 +30,6 @@
   "window": 8,
   "asked": 2.0
  },
- "grace": 42136
+ "grace": 42136,
+ "updated": 1798517872
 }
