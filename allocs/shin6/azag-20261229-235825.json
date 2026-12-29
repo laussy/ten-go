@@ -1,0 +1,26 @@
+{
+ "id": "azag-20261229-235825",
+ "campaign": "shin6",
+ "machine": "azag",
+ "kernels": 32,
+ "hours": 8.0,
+ "created": 1798585105,
+ "deadline": 1798642898,
+ "cost_kernel_h": 9.4,
+ "pumps": [
+  297
+ ],
+ "done": [],
+ "times": {},
+ "results": [],
+ "status": "open",
+ "tengo": "1.59",
+ "shinshu": null,
+ "shugeki": false,
+ "tekizai": {
+  "lean": "large",
+  "window": 8,
+  "asked": 2.0
+ },
+ "grace": 42161
+}
